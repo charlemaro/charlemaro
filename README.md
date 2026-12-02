@@ -32,6 +32,5 @@ I build backend services and automation frameworks, and I care about code that i
 
 ## 📫 Connect
 
-- LinkedIn: <!-- EDIT: your link -->
+- LinkedIn: [Link](https://www.linkedin.com/in/charlemaro/)
 - Portfolio: <!-- EDIT: your portfolio link -->
-- Email: <!-- EDIT: optional -->
