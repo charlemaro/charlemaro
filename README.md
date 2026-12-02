@@ -1,6 +1,6 @@
 # Hi, I'm Charle 👋
 
-**Software Engineer · Java & Spring Boot ·Python Developer · Test Automation**
+**Software Engineer · Java & Spring Boot · Python Developer · Test Automation**
 
 I build backend services and automation frameworks, and I care about code that is tested, readable and easy to run. <!-- EDIT: add 1 line about your current role/experience -->
 
